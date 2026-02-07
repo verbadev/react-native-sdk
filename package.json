@@ -1,0 +1,57 @@
+{
+  "name": "@verbadev/react-native",
+  "version": "0.1.0",
+  "description": "React Native SDK for Verba Translation Management System",
+  "main": "dist/index.js",
+  "module": "dist/index.mjs",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.mjs",
+      "require": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsup",
+    "dev": "tsup --watch",
+    "typecheck": "tsc --noEmit",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "verba",
+    "react-native",
+    "translations",
+    "i18n",
+    "localization",
+    "l10n",
+    "expo"
+  ],
+  "author": "",
+  "license": "MIT",
+  "peerDependencies": {
+    "react": ">=18",
+    "react-native": ">=0.70",
+    "@verbadev/js": ">=0.2.0",
+    "@verbadev/react": ">=0.1.0"
+  },
+  "peerDependenciesMeta": {
+    "expo-localization": {
+      "optional": true
+    },
+    "react-native-localize": {
+      "optional": true
+    }
+  },
+  "devDependencies": {
+    "@types/react": "^19.0.0",
+    "react": "^19.0.0",
+    "@verbadev/js": "file:../js",
+    "@verbadev/react": "file:../react",
+    "tsup": "^8.0.0",
+    "typescript": "^5.0.0"
+  }
+}
