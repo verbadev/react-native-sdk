@@ -49,8 +49,8 @@
   "devDependencies": {
     "@types/react": "^19.0.0",
     "react": "^19.0.0",
-    "@verbadev/js": "file:../js",
-    "@verbadev/react": "file:../react",
+    "@verbadev/js": "^0.2.0",
+    "@verbadev/react": "^0.1.0",
     "tsup": "^8.0.0",
     "typescript": "^5.0.0"
   }
